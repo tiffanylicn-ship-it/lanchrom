@@ -5734,6 +5734,113 @@ export const EUROPE_HPLC_ARTICLES: TechnicalBlogArticle[] = [
       { label: "Explore Clinical Diagnostics", href: "/industries/clinical-diagnostics" },
     ],
   },
+  {
+    slug: "acetonitrile-b4-007-whole-blood-peptide-lcms-stabilization-qualification",
+    title: "Acetonitrile B4-007 Whole-Blood Peptide LC-MS Stabilization Qualification: A Lot-Bridge Plan",
+    shortTitle: "Whole-Blood Peptide LC-MS Acetonitrile Qualification",
+    description: "An acetonitrile B4-007 whole blood peptide LC-MS stabilization qualification plan for controlling collection delay, acidification, precipitation, cleanup and solvent-lot changes.",
+    primaryKeyword: "acetonitrile B4-007 whole blood peptide LC-MS stabilization qualification",
+    tag: "Peptide Bioanalysis",
+    readingTime: "11 min technical guide",
+    intro: "Acetonitrile B4-007 whole blood peptide LC-MS stabilization qualification starts before the solvent reaches the sample. A labile peptide can degrade during collection and bench handling, while precipitation recovery, matrix removal and ionisation can change later in the workflow. A 2026 study of the 15-mer peptide B4-007 in mouse whole blood addressed these linked risks with immediate acidification, acetonitrile-mediated protein precipitation and matrix cleanup. For a buyer or bioanalytical laboratory, the practical task is not to copy one published procedure. It is to preserve the order and timing of the stabilisation system, then determine whether a candidate acetonitrile lot remains suitable for the laboratory's own peptide, matrix, package and LC-MS/MS method.",
+    painPoints: [
+      { title: "Degradation begins before extraction", detail: "Collection-to-acidification delay, blood temperature and mixing can alter peptide response before acetonitrile is added, making a handling difference look like a solvent-lot effect." },
+      { title: "Precipitation is mistaken for complete stabilisation", detail: "Removing protein can improve recovery and matrix cleanliness, but it does not prove that enzymatic loss was stopped early enough or that the peptide remains stable in the processed extract." },
+      { title: "Several variables change with the bottle", detail: "A new acetonitrile lot is often introduced beside fresh acid, internal-standard stock, cleanup materials or source maintenance, leaving no interpretable cause for a response shift." },
+      { title: "A published animal method becomes a universal claim", detail: "Evidence for B4-007 in mouse whole blood does not automatically establish suitability for another peptide, species, matrix, sampling device or regulated study." },
+    ],
+    sections: [
+      {
+        heading: "Separate ex vivo stability from acetonitrile precipitation performance",
+        paragraphs: [
+          "Start with two linked but different questions. The stability question asks whether the intact peptide survives from collection through initial treatment. The precipitation question asks whether the treated sample yields a reproducible, sufficiently clean extract for the LC-MS/MS procedure. A result can fail either question: early proteolysis may lower recovery even when the supernatant is clear, while incomplete precipitation or residual matrix can suppress response after the peptide has been stabilised.",
+          "The B4-007 study systematically examined stabilisation approaches in mouse whole blood. The authors reported incomplete protection from commonly used protease-inhibitor strategies and instability after organic-solvent treatment when matrix removal was inadequate. Their integrated procedure used immediate acidification with 10% formic acid, followed by acetonitrile-mediated precipitation and cleanup. The method used 5 µL of whole blood and was applied to a preliminary mouse pharmacokinetic study. Those conditions define the paper's experiment; they are not LANCHROM specifications and should not be treated as universal starting concentrations for another analyte.",
+          "Write a cause map before comparing lots. Include collection device, anticoagulant, sampled volume, matrix temperature, collection-to-treatment time, acid identity and concentration, mixing, acetonitrile ratio, precipitation time and temperature, centrifugation, supernatant transfer, cleanup, evaporation or dilution, autosampler conditions and injection order. Mark which variables act before precipitation and which act after it. This prevents a candidate lot from absorbing every unexplained source of peptide loss.",
+        ],
+        points: [
+          "Define an intact-peptide stability question separately from extract-cleanliness and recovery questions.",
+          "Use the published workflow as evidence for a combined strategy, not as a transferable prescription.",
+          "Record the exact point at which the internal standard enters the workflow because it determines what losses it can reveal.",
+        ],
+      },
+      {
+        heading: "Lock the time-critical whole-blood handling sequence",
+        paragraphs: [
+          "Whole-blood peptide work needs a clock, not only a recipe. Define when timing begins, who records it and what event stops each interval. Relevant intervals can include collection to acidification, acidification to mixing, mixing to acetonitrile addition, precipitation contact time, centrifugation delay and time to controlled storage. Use the same tubes, pipettes, mixing pattern, temperature and operators or deliberately block them across retained- and candidate-lot arms.",
+          "Challenge the handling window before the solvent bridge if the laboratory has not already established it. Prepare matched matrix samples at the intended time point and at justified delay conditions while holding acetonitrile constant. Review intact-analyte and internal-standard behaviour rather than relying on visual precipitation alone. If delay changes the result materially, set an operational limit and train the collection team before evaluating the new lot. A solvent comparison performed inside an uncontrolled handling window cannot support a clear material decision.",
+          "Acidification is also a controlled preparation. Record acid grade, stock concentration, preparation date, dispensing volume, container and storage. Confirm that the final procedure remains compatible with the peptide, internal standard, precipitation step, cleanup material and LC-MS system. Do not increase acid strength simply because the cited B4-007 study used a relatively high concentration; another peptide may have different chemical stability, chromatographic or source-response behaviour.",
+        ],
+      },
+      {
+        heading: "Design the acetonitrile B4-007 whole blood peptide LC-MS stabilization qualification bridge",
+        paragraphs: [
+          "Use a retained qualified acetonitrile lot as the comparator when available. Record supplier, grade, lot, package, seal condition, opening date, storage and dispensing history for both materials. Bottle history matters because water exposure, repeated transfers and contaminated dispensing hardware can create an apparent manufacturing-lot effect. Keep formic acid, water, cleanup materials, standards, anticoagulant, column, mobile-phase additives and instrument state constant.",
+          "Split a homogeneous matrix pool or appropriately characterised matrix source between solvent arms. Make independent preparations at each concentration rather than repeated injections from one vial. Include matrix blanks, zero samples, low, middle and high quality controls, and a suitable upper-range or dilution condition when relevant to the intended procedure. Place retained and candidate preparations across balanced sequence blocks so one lot does not always follow source start-up, calibration or high-concentration injections.",
+          "A small factorial investigation is useful when acetonitrile performs more than one role. One arm can use retained solvent for precipitation and mobile phase, another candidate solvent for precipitation with retained mobile phase, and another retained precipitation solvent with candidate mobile phase. This separates extraction and chromatographic contributions without changing every reagent at once. If the same package supplies both roles in routine work, a final combined confirmation can follow after the individual effects are understood.",
+          "Predefine material acceptance at the method level. Suitable observations may include intact-peptide recovery, internal-standard-normalised response, matrix effect, precision, calibration behaviour, carryover, retention, peak shape, qualifier or fragment agreement where applicable, processed-sample stability and blank background. Numerical limits must come from the laboratory's approved method, protocol and study purpose; they should not be invented from a supplier article or copied from an unrelated peptide.",
+        ],
+        points: [
+          "Compare independent preparations, not only replicate injections.",
+          "Balance lot, concentration, preparation and injection order.",
+          "Separate precipitation-solvent and mobile-phase effects when acetonitrile serves both roles.",
+        ],
+      },
+      {
+        heading: "Use controls that reveal where peptide loss enters",
+        paragraphs: [
+          "Every control should answer a location question. A solvent or mobile-phase blank can reveal instrument and reagent background. A full process blank adds tubes, acidification, precipitation and cleanup. A zero sample containing internal standard checks interference and internal-standard response. Matrix quality controls challenge the complete preparation. A post-extraction spike can help distinguish extraction loss from matrix-related ionisation effects when the experiment is designed and interpreted appropriately.",
+          "ICH M10 describes intended-purpose bioanalytical validation and includes selectivity, specificity, matrix effect, calibration range, accuracy, precision, carryover and stability among the relevant chromatography characteristics. It also distinguishes full, partial and cross-validation contexts. Use the current guideline and the laboratory's quality system to decide the required scope after a reagent or method change. Passing a solvent-lot bridge does not by itself replace any validation or study-sample obligations that apply to the method.",
+          "Stability should cover the intervals created by the actual workflow. Consider the untreated or acidified matrix hold, the interval before precipitation, the processed extract in the autosampler, reinjection where intended, and storage or freeze-thaw conditions relevant to the study. Review whether the retained and candidate lots respond differently across time. A stable initial response followed by candidate-specific decline is a different failure mode from identical decline in both arms, which may point back to the procedure rather than the material.",
+        ],
+      },
+      {
+        heading: "Turn the bridge into a controlled purchasing and lifecycle record",
+        paragraphs: [
+          "The final report should connect the analytical evidence to the exact purchased material. Record acetonitrile identity, grade, lot, package, batch document reference and storage; the comparator; matrix source; peptide and internal-standard references; preparation version; sequence; acceptance criteria; deviations; raw-data location and decision. Limit approval to the tested application. A result for B4-007 in mouse whole blood should not silently approve plasma, human blood, a different peptide or another cleanup platform.",
+          "Define reassessment triggers: supplier or manufacturing-site change, grade or specification change, packaging or closure change, repeated document discrepancy, unusual blank background, collection-device change, revised acidification or precipitation ratio, new cleanup material, matrix or species change, column or source change, and a new sample-stability window. Trend complaints and method performance by lot and package so future investigations can distinguish isolated instrument events from recurring material patterns.",
+          "For procurement, request the controlled product specification, current SDS and batch-specific certificate of analysis appropriate to the destination and use. Compare documents before the qualification material enters a study. Analytical suitability remains the laboratory's decision: supplier documents define the released material, while the lot bridge demonstrates whether that material is fit for this peptide workflow under the tested conditions.",
+        ],
+      },
+    ],
+    caseStudy: {
+      label: "Illustrative application scenario",
+      title: "A Swiss peptide CRO introduces a candidate acetonitrile lot during a mouse study",
+      context: "An illustrative CRO observes lower B4-007 response after a new acetonitrile bottle is opened. The bottle change also coincides with a fresh formic-acid stock, new cleanup cartridges and source maintenance, so the initial sequence cannot identify the cause.",
+      actions: [
+        "The team freezes the method version and establishes a documented collection-to-acidification and acidification-to-precipitation timing window using the retained solvent.",
+        "Matched mouse whole-blood pools are split across retained and candidate acetonitrile, with independent blanks and low, middle and high QC preparations in balanced run blocks.",
+        "Extraction-only and mobile-phase comparison arms separate precipitation recovery and matrix effect from chromatographic background and source response.",
+        "Quality reviews intact-peptide response, internal-standard behaviour, matrix effect, precision, carryover, retention and processed-sample stability before deciding the candidate lot's scope.",
+      ],
+      result: "The design can distinguish a candidate-solvent effect from delayed stabilisation, cleanup variation or instrument state. This is an illustrative framework, not a LANCHROM customer result, a validated LANCHROM method, a guaranteed recovery improvement or a claim that the B4-007 procedure transfers to another peptide.",
+    },
+    checklist: [
+      "Intended peptide, species, matrix, study phase and method version documented",
+      "Collection device, anticoagulant, sample volume and matrix temperature controlled",
+      "Collection-to-acidification and acidification-to-precipitation timing recorded",
+      "Acid identity, grade, stock, concentration, volume and preparation date fixed",
+      "Retained and candidate acetonitrile grade, lot, package and opening history recorded",
+      "Precipitation ratio, mixing, temperature, centrifugation and transfer steps locked",
+      "Cleanup material, internal-standard addition point and mobile-phase reagents held constant",
+      "Independent matrix blanks, zero samples and low/middle/high QC preparations included",
+      "Lot, concentration, preparation and injection order balanced",
+      "Recovery, matrix effect, precision, background, carryover and peak criteria approved",
+      "Relevant matrix and processed-sample stability intervals evaluated",
+      "Decision scope, deviations, retained samples and reassessment triggers recorded",
+    ],
+    sources: [
+      { label: "PubMed Central - Stabilized whole-blood LC-MS/MS method for peptide B4-007", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13649323/" },
+      { label: "PubMed - B4-007 peptide instability and stabilization study", href: "https://pubmed.ncbi.nlm.nih.gov/42852173/" },
+      { label: "EMA - ICH M10 bioanalytical method validation", href: "https://www.ema.europa.eu/en/scientific-guidelines/ich-m10-bioanalytical-method-validation" },
+      { label: "FDA - Bioanalytical Method Validation Guidance for Industry", href: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/bioanalytical-method-validation-guidance-industry" },
+    ],
+    productLinks: [
+      { label: "View LC-MS Grade Acetonitrile", href: "/products/lcms-grade-solvents/acetonitrile-for-lc-ms" },
+      { label: "Browse LC-MS Grade Solvents", href: "/products/high-purity-solvents/lcms-grade-solvents" },
+      { label: "Explore LC-MS Analysis", href: "/applications/lcms-analysis" },
+      { label: "Explore CRO and Bioanalytical Labs", href: "/industries/cro" },
+    ],
+  },
 ];
 
 export function getEuropeHplcArticle(slug: string) {
